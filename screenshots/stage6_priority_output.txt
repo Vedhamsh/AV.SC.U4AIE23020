@@ -1,0 +1,40 @@
+Fetching notifications from API...
+
+Total notifications fetched: 20
+
+=== Top 10 Priority Notifications ===
+
+#1
+  ID        : b1841ad6-907a-4b72-ae4f-3bd80d032024
+  Type      : Placement
+  Message   : Booking Holdings Inc. hiring
+  Timestamp : 2026-05-06 04:24:17
+  Score     : 2.348
+
+#2
+  ID        : 3c0a7696-d877-4d68-bad5-fa51706e94ab
+  Type      : Placement
+  Message   : Eli Lilly and Company hiring
+  Timestamp : 2026-05-05 22:53:41
+  Score     : 2.2761
+
+#3
+  ID        : ffc29041-10b9-41a5-8b8b-2d7acd7ba04b
+  Type      : Placement
+  Message   : Microsoft Corporation hiring
+  Timestamp : 2026-05-05 21:53:37
+  Score     : 2.2631
+
+#4
+  ID        : 4bb112cd-a75a-433e-8ca7-9411663c8862
+  Type      : Placement
+  Message   : Berkshire Hathaway Inc. hiring
+  Timestamp : 2026-05-05 21:24:29
+  Score     : 2.2567
+
+#5
+  ID        : 5632b08c-0af8-46dc-a378-116f7d30efcd
+  Type      : Placement
+  Message   : Apple Inc. hiring
+  Timestamp : 2026-05-05 16:54:25
+  Score     : 2.198
